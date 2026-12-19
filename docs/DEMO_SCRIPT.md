@@ -2,7 +2,7 @@
 
 **Project:** Explainable ML Pipeline for AML Fraud Detection & Business Risk Management  
 **Course:** 22MDC56 Machine Learning Laboratory  
-**Team:** Sameul D (2403717673721040), Mounica K (2403717673722028), Naveen raj (2403717673721033)
+**Team:** Samuel D (2403717673721040), Mounica K (2403717673722028), Naveen raj (2403717673721033)
 
 ---
 
